@@ -32,8 +32,8 @@ docker build -t <dwol>:<latest> .
 
 ```shell
 docker run --rm --net=host \
-               -e mac='58:11:22:b6:47:6c' \   # 目标机MAC地址
-               -e ip='192.168.5.100' \        # 目标机IP
+               -e mac='xx:xx:xx:xx:xx:xx' \   # 目标机MAC地址
+               -e ip='192.168.1.123' \        # 目标机IP
                -e port=9 \
                --restart=no \
                --name="WakeOnLan" \
@@ -41,12 +41,6 @@ docker run --rm --net=host \
 ```
 
 每次运行这个容器会唤醒一次对应主机，然后销毁容器，相当于容器开关就是唤醒按钮~
-
-58:11:22:b6:47:6c
-
-192.168.5.100
-
-
 
 ### 2.直接python运行
 
